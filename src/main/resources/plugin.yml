@@ -1,0 +1,20 @@
+name: VeinMinerLite
+version: '${version}'
+main: io.github.hsdhdxhhx.veinminer.VeinMinerLite
+api-version: '1.21'
+description: Lightweight ore vein mining plugin for Paper 1.21+.
+author: hsdhdxhhx
+
+commands:
+  veinminer:
+    description: Toggle vein mining or reload configuration.
+    usage: /<command> <toggle|reload>
+    aliases: [vm]
+
+permissions:
+  veinminer.use:
+    description: Allows using vein miner and toggling it for yourself.
+    default: true
+  veinminer.admin:
+    description: Allows reloading VeinMinerLite configuration.
+    default: op

@@ -1,0 +1,40 @@
+# VeinMinerLite Configuration
+
+# Maximum number of blocks mined in a single vein (including the initial block)
+max-blocks: 32
+
+# Require the player to sneak while breaking an ore block
+require-sneak: true
+
+# Require the player to hold a pickaxe
+require-pickaxe: true
+
+# Do not trigger vein mining for players in Creative mode
+ignore-creative: true
+
+# Allow vein mining to break the tool when durability reaches 0
+# When false, vein mining stops once the tool reaches 1 remaining durability
+allow-tool-break: false
+
+# List of ore materials that can be vein mined
+# Regular and deepslate variants of the same ore are treated as the same vein
+allowed-ores:
+  - COAL_ORE
+  - DEEPSLATE_COAL_ORE
+  - COPPER_ORE
+  - DEEPSLATE_COPPER_ORE
+  - IRON_ORE
+  - DEEPSLATE_IRON_ORE
+  - GOLD_ORE
+  - DEEPSLATE_GOLD_ORE
+  - REDSTONE_ORE
+  - DEEPSLATE_REDSTONE_ORE
+  - LAPIS_ORE
+  - DEEPSLATE_LAPIS_ORE
+  - DIAMOND_ORE
+  - DEEPSLATE_DIAMOND_ORE
+  - EMERALD_ORE
+  - DEEPSLATE_EMERALD_ORE
+  - NETHER_GOLD_ORE
+  - NETHER_QUARTZ_ORE
+  - ANCIENT_DEBRIS
